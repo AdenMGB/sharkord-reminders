@@ -1,0 +1,10 @@
+{
+  "id": "sharkord-reminders",
+  "name": "Reminders",
+  "version": "1.0.0",
+  "sdkVersion": 2,
+  "author": "AdenMGB",
+  "description": "Schedule channel messages and DM-style reminders with /remind and /schedule.",
+  "homepage": "https://github.com/AdenMGB/sharkord-reminders",
+  "logo": "https://raw.githubusercontent.com/AdenMGB/sharkord-reminders/main/assets/logo.webp"
+}
